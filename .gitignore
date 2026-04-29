@@ -1,1 +1,6 @@
 venv/*
+testingimage.jpg 
+model.keras
+dataset*
+images
+__pycache__
